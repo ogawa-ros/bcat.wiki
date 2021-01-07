@@ -85,7 +85,8 @@ class stage1:
         pass
         
     def get_rf_axis(self):
-        return self.rf.get_axis(self.spectrum.shape[1])```
+        return self.rf.get_axis(self.spectrum.shape[1])
+```
 
 ## 使い方
 ```
